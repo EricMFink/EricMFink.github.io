@@ -67,8 +67,6 @@ format:
 
 ### [Jellyfin](http://golem-nas:9096/)
 
-### [Calibre](http://golem-nas:8213/)
-
 ### [Zotero](https://www.zotero.org/emfink/library)
 
 ### [Kanso](https://kansoeditor.netlify.app/)
