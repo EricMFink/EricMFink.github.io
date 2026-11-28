@@ -59,7 +59,7 @@ format:
 
 ### [Codeberg](https://codeberg.org/emfink)
 
-### [Presentations](https://www.emfink.net/revealjs)
+### [Presentations](https://www.emfink.net/Presentations)
 
 ### [Music](/Music)
 
