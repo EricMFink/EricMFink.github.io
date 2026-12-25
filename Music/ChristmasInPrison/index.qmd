@@ -1,6 +1,7 @@
 ---
 song: Christmas in Prison
-
+image: /img/music/christmas-in-prison.jpg
+image-alt: Evergreen wreath and a red bow hanging on a prison cell door
 ---
 
 ## Christmas in Prison

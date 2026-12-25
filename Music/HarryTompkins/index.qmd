@@ -1,5 +1,7 @@
 ---
 song: The Ballad of Harry Tompkins
+image: /img/music/harry-tompkins.png.jpg
+image-alt: Harry Thompson, who lost his arm and his lawsuit
 ---
 
 ## The Ballad of Harry Tompkins
