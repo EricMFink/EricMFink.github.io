@@ -25,6 +25,8 @@ format:
 - [New Paint](/Music/NewPaint)
 
 - [The Ballad of Harry Tompkins](/Music/HarryTompkins)
+  
+- [Christmas in Prison](/Music/ChristmasInPrison)
 
 :::
 

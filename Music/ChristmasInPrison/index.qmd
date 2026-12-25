@@ -1,0 +1,26 @@
+---
+song: Christmas in Prison
+
+---
+
+## Christmas in Prison
+
+::: {.grid}
+
+::: {.g-col-5}
+
+::: {.player} 
+
+![New Paint](/img/music/christmas-in-prison.jpg) 
+
+:::
+ 
+{{< audio file="/media/ChristmasInPrison.mp3">}}
+
+:::
+
+::: {.g-col7}
+
+:::
+
+:::
